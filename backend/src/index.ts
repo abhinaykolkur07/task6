@@ -17,6 +17,7 @@ app.use("/api/grade", gradeRouter);
 app.use("/api/analytics", analyticsRouter);
 
 const PORT = Number(process.env.PORT) || 4000;
-app.listen(PORT, () => {
-  console.log(`AI Quiz backend running on http://localhost:${PORT}`);
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`AI Quiz backend running on port ${PORT}`);
 });
